@@ -1,0 +1,41 @@
+{
+ "drawing": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438 - 900438-04-001.jpg",
+ "version": 1,
+ "trace": "_traces/6d4197ca4827297e.svg",
+ "sheet": {
+  "number": "900438-04-001",
+  "title": "",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1414, 2000],
+  "mm": [305.3, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [2.4, 0.0, 305.3, 432.0],
+ "outlines": {
+  "line": {"rings": 106, "straight": {"n": 1124, "mm": 2707.4}, "curved": {"n": 138, "mm": 198.1}},
+  "text": {"rings": 22, "straight": {"n": 98, "mm": 100.1}, "curved": {"n": 46, "mm": 62.4}}
+ },
+ "circles": [],
+ "boxes": [{"mm": [9.3, 309.4, 14.2, 343.1], "w": 5.0, "h": 33.7, "from": "ring"}],
+ "text": {
+  "words": 3,
+  "lines": [
+   {"mm": [36.5, 323.0, 52.0, 327.8], "text": "5.25 in_"},
+   {"mm": [36.5, 85.5, 46.9, 90.3], "text": "7.00"},
+   {"mm": [55.3, 41.2, 67.1, 46.0], "text": "16.50"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout 900438-04-001, size B (assumed) 305 × 432 mm, 1414 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 2–305 mm across, 0–432 mm up",
+  "- **Outlines:** line 106 rings, 1,124 straight (2,707 mm) / 138 curved (198 mm); text 22 rings, 98 straight (100 mm) / 46 curved (62.4 mm)",
+  "- **Closed boxes:** 1",
+  "- **Words (OCR):** 3 in 3 lines: 5.25 in_ · 7.00 · 16.50"
+ ]
+}

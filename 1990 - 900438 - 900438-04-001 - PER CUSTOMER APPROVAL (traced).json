@@ -1,0 +1,44 @@
+{
+ "drawing": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438 - 900438-04-001 - PER CUSTOMER APPROVAL.jpg",
+ "version": 1,
+ "trace": "_traces/da7abec2c936e70a.svg",
+ "sheet": {
+  "number": "900438-04-001",
+  "title": "Per Customer Approval",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 180,
+  "px": [1414, 2000],
+  "mm": [305.3, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 14.7, 296.5, 287.6],
+ "outlines": {
+  "line": {"rings": 164, "straight": {"n": 1838, "mm": 5201.9}, "curved": {"n": 294, "mm": 475.3}},
+  "text": {"rings": 186, "straight": {"n": 1309, "mm": 1775.4}, "curved": {"n": 410, "mm": 645.4}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [260.5, 80.7, 270.7, 87.0], "w": 10.2, "h": 6.3, "from": "ring"},
+  {"mm": [260.6, 74.3, 270.7, 80.3], "w": 10.1, "h": 6.0, "from": "ring"},
+  {"mm": [119.0, 48.1, 154.4, 54.4], "w": 35.4, "h": 6.3, "from": "ring"},
+  {"mm": [118.8, 41.3, 154.4, 47.9], "w": 35.6, "h": 6.6, "from": "ring"},
+  {"mm": [119.2, 34.8, 154.6, 41.3], "w": 35.4, "h": 6.5, "from": "ring"},
+  {"mm": [119.2, 28.3, 154.6, 34.8], "w": 35.4, "h": 6.5, "from": "ring"},
+  {"mm": [183.5, 15.5, 254.5, 29.1], "w": 71.0, "h": 13.6, "from": "ring"},
+  {"mm": [255.0, 16.6, 271.0, 29.1], "w": 16.0, "h": 12.5, "from": "ring"},
+  {"mm": [172.5, 15.5, 183.3, 28.1], "w": 10.8, "h": 12.5, "from": "ring"},
+  {"mm": [119.2, 15.3, 137.3, 27.9], "w": 18.1, "h": 12.5, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout 900438-04-001, size B (assumed) 305 × 432 mm, 1414 × 2000 px traced (0.216 mm/px), turned 180°",
+  "- **Ink extent:** 0–296 mm across, 15–288 mm up",
+  "- **Outlines:** line 164 rings, 1,838 straight (5,202 mm) / 294 curved (475 mm); text 186 rings, 1,309 straight (1,775 mm) / 410 curved (645 mm)",
+  "- **Closed boxes:** 10"
+ ]
+}

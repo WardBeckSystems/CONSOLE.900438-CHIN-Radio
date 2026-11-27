@@ -1,0 +1,51 @@
+{
+ "drawing": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438 - 1400-04-003 - ISSUEI DATEI REVISION.jpg",
+ "version": 1,
+ "trace": "_traces/9cdd240a28f89385.svg",
+ "sheet": {
+  "number": "1400-04-003",
+  "title": "Issuei Datei Revision",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 270,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 19.4, 413.9, 305.3],
+ "outlines": {
+  "line": {"rings": 370, "straight": {"n": 3257, "mm": 8302.5}, "curved": {"n": 598, "mm": 1092.6}},
+  "text": {"rings": 240, "straight": {"n": 1527, "mm": 1798.0}, "curved": {"n": 491, "mm": 740.4}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [105.6, 166.5, 243.1, 243.8], "w": 137.5, "h": 77.2, "from": "ring"},
+  {"mm": [290.4, 91.1, 302.7, 97.2], "w": 12.3, "h": 6.0, "from": "ring"},
+  {"mm": [303.1, 90.9, 315.0, 96.9], "w": 11.9, "h": 6.0, "from": "ring"},
+  {"mm": [315.2, 90.5, 402.9, 96.9], "w": 87.7, "h": 6.5, "from": "ring"},
+  {"mm": [259.3, 71.9, 413.4, 90.9], "w": 154.2, "h": 19.0, "from": "ring"},
+  {"mm": [259.3, 66.1, 294.9, 72.3], "w": 35.6, "h": 6.3, "from": "ring"},
+  {"mm": [295.4, 45.8, 413.4, 72.1], "w": 118.1, "h": 26.3, "from": "ring"},
+  {"mm": [279.8, 67.6, 282.0, 70.8], "w": 2.2, "h": 3.2, "from": "ring"},
+  {"mm": [259.3, 59.6, 294.9, 65.8], "w": 35.6, "h": 6.3, "from": "ring"},
+  {"mm": [259.3, 53.1, 294.9, 59.4], "w": 35.6, "h": 6.3, "from": "ring"},
+  {"mm": [259.3, 46.4, 294.9, 52.9], "w": 35.6, "h": 6.5, "from": "ring"},
+  {"mm": [259.3, 33.7, 277.4, 46.2], "w": 18.1, "h": 12.5, "from": "ring"},
+  {"mm": [277.9, 40.2, 313.7, 46.0], "w": 35.8, "h": 5.8, "from": "ring"},
+  {"mm": [314.1, 32.9, 325.4, 45.9], "w": 11.2, "h": 13.1, "from": "ring"},
+  {"mm": [325.6, 33.0, 397.0, 45.6], "w": 71.5, "h": 12.5, "from": "ring"},
+  {"mm": [397.5, 32.8, 413.2, 45.3], "w": 15.8, "h": 12.5, "from": "ring"},
+  {"mm": [277.9, 33.5, 313.7, 39.7], "w": 35.8, "h": 6.3, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout 1400-04-003, size B (assumed) 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px), turned 270°",
+  "- **Ink extent:** 0–414 mm across, 19–305 mm up",
+  "- **Outlines:** line 370 rings, 3,257 straight (8,302 mm) / 598 curved (1,093 mm); text 240 rings, 1,527 straight (1,798 mm) / 491 curved (740 mm)",
+  "- **Closed boxes:** 17"
+ ]
+}

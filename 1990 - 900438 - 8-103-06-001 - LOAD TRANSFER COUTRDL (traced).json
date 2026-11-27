@@ -1,0 +1,57 @@
+{
+ "drawing": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438 - 8-103-06-001 - LOAD TRANSFER COUTRDL.jpg",
+ "version": 1,
+ "trace": "_traces/f500baa4393b6082.svg",
+ "sheet": {
+  "number": "8-103-06-001",
+  "title": "Load Transfer Coutrdl",
+  "dtype": "06",
+  "type": "component layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 270,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 19.4, 427.5, 305.3],
+ "outlines": {
+  "line": {"rings": 337, "straight": {"n": 3764, "mm": 7610.9}, "curved": {"n": 957, "mm": 991.1}},
+  "text": {"rings": 139, "straight": {"n": 1270, "mm": 1283.8}, "curved": {"n": 411, "mm": 471.0}}
+ },
+ "circles": [
+  {"c": [104.3, 226.3], "r": 10.5, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.7},
+  {"c": [129.9, 134.8], "r": 10.4, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.7},
+  {"c": [156.7, 225.1], "r": 10.4, "kind": "circle", "span": 360, "from": ["outline"], "stroke": 0.6},
+  {"c": [130.5, 180.4], "r": 4.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [130.4, 180.1], "r": 2.1, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [88.8, 132.6], "r": 1.1, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [88.8, 122.3], "r": 1.1, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [117.2, 163.7, 143.8, 197.3], "w": 26.6, "h": 33.7, "from": "ring"},
+  {"mm": [411.5, 83.6, 424.0, 89.7], "w": 12.5, "h": 6.1, "from": "ring"},
+  {"mm": [318.9, 83.8, 331.4, 89.6], "w": 12.5, "h": 5.8, "from": "ring"},
+  {"mm": [332.1, 83.8, 344.8, 89.6], "w": 12.8, "h": 5.8, "from": "ring"},
+  {"mm": [345.4, 83.6, 411.1, 89.6], "w": 65.6, "h": 6.0, "from": "ring"},
+  {"mm": [285.9, 65.2, 424.0, 82.7], "w": 138.2, "h": 17.5, "from": "ring"},
+  {"mm": [307.4, 71.2, 316.1, 76.6], "w": 8.6, "h": 5.4, "from": "ring"},
+  {"mm": [318.9, 38.8, 424.2, 64.8], "w": 105.4, "h": 26.0, "from": "ring"},
+  {"mm": [285.9, 45.5, 318.5, 51.4], "w": 32.6, "h": 5.9, "from": "ring"},
+  {"mm": [285.9, 39.1, 318.2, 44.9], "w": 32.4, "h": 5.8, "from": "ring"},
+  {"mm": [332.1, 25.9, 397.3, 38.3], "w": 65.2, "h": 12.4, "from": "ring"},
+  {"mm": [397.9, 25.9, 424.1, 38.3], "w": 26.2, "h": 12.4, "from": "ring"},
+  {"mm": [285.9, 25.9, 318.5, 38.2], "w": 32.7, "h": 12.4, "from": "ring"},
+  {"mm": [318.9, 25.9, 331.4, 38.2], "w": 12.5, "h": 12.4, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** component layout 8-103-06-001, size B (assumed) 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px), turned 270°",
+  "- **Ink extent:** 0–428 mm across, 19–305 mm up",
+  "- **Outlines:** line 337 rings, 3,764 straight (7,611 mm) / 957 curved (991 mm); text 139 rings, 1,270 straight (1,284 mm) / 411 curved (471 mm)",
+  "- **Circles and arcs:** 7 circles, 0 arcs; largest r 10.5 @ (104.3, 226.3), r 10.4 @ (129.9, 134.8), r 10.4 @ (156.7, 225.1), r 4.4 @ (130.5, 180.4)",
+  "- **Closed boxes:** 14"
+ ]
+}

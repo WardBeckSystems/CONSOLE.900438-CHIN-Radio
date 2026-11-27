@@ -1,0 +1,83 @@
+{
+ "drawing": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438 - 900438-04-001 - ASTER MSTRI AUX FUTURE DULES IMOD IMOD.jpg",
+ "version": 1,
+ "trace": "_traces/5a00b947bce7182e.svg",
+ "sheet": {
+  "number": "900438-04-001",
+  "title": "Aster Mstri Aux Future Dules Imod Imod",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1414, 2000],
+  "mm": [305.3, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [1.8, 0.0, 305.3, 431.9],
+ "outlines": {
+  "line": {"rings": 266, "straight": {"n": 3734, "mm": 13007.5}, "curved": {"n": 335, "mm": 457.6}},
+  "text": {"rings": 208, "straight": {"n": 1437, "mm": 1695.3}, "curved": {"n": 509, "mm": 702.9}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [45.6, 299.5, 55.9, 345.0], "w": 10.4, "h": 45.6, "from": "ring"},
+  {"mm": [24.6, 299.2, 35.2, 344.8], "w": 10.6, "h": 45.6, "from": "ring"},
+  {"mm": [35.0, 299.5, 45.8, 344.8], "w": 10.8, "h": 45.3, "from": "ring"},
+  {"mm": [14.0, 299.0, 24.9, 344.6], "w": 10.9, "h": 45.6, "from": "ring", "words": ["1m4974M479", "MSTRI AUX", "DULES |MOD MoD"]},
+  {"mm": [189.6, 309.0, 194.7, 342.8], "w": 5.2, "h": 33.9, "from": "ring"},
+  {"mm": [196.3, 311.3, 251.5, 327.3], "w": 55.3, "h": 16.0, "from": "ring", "words": ["PSI", "M625B"]},
+  {"mm": [4.1, 251.7, 35.8, 297.7], "w": 31.7, "h": 46.0, "from": "ring", "words": ["M495", "MONITOR", "MODULES"]},
+  {"mm": [35.6, 252.0, 46.2, 297.7], "w": 10.6, "h": 45.8, "from": "ring", "words": ["M451M453A", "TB", "MOD"]},
+  {"mm": [46.2, 252.2, 56.6, 297.7], "w": 10.4, "h": 45.6, "from": "ring", "words": ["CUE", "AMP"]},
+  {"mm": [48.8, 65.4, 58.7, 73.2], "w": 9.9, "h": 7.8, "from": "ring"},
+  {"mm": [27.9, 65.0, 38.0, 73.0], "w": 10.1, "h": 7.9, "from": "ring"},
+  {"mm": [6.9, 65.0, 16.8, 72.8], "w": 9.9, "h": 7.8, "from": "ring"},
+  {"mm": [17.3, 65.0, 27.4, 72.8], "w": 10.1, "h": 7.8, "from": "ring"}
+ ],
+ "text": {
+  "words": 42,
+  "lines": [
+   {"mm": [244.2, 362.3, 262.1, 367.1], "text": "19.00 in_"},
+   {"mm": [15.1, 346.1, 32.4, 348.7], "text": "MONO AUX"},
+   {"mm": [0.0, 326.7, 9.1, 331.5], "text": "1497"},
+   {"mm": [13.2, 326.7, 35.4, 332.2], "text": "1m4974M479"},
+   {"mm": [0.0, 322.3, 34.3, 327.1], "text": "ASTER MSTRI AUX"},
+   {"mm": [274.4, 322.8, 290.6, 327.6], "text": "FUTURE"},
+   {"mm": [0.0, 317.6, 34.5, 323.1], "text": "DULES |MOD MoD"},
+   {"mm": [221.3, 320.2, 228.9, 324.0], "text": "PSI"},
+   {"mm": [278.1, 318.0, 287.1, 322.8], "text": "PS2"},
+   {"mm": [217.8, 315.2, 231.9, 320.0], "text": "M625B"},
+   {"mm": [275.7, 313.7, 289.7, 318.5], "text": "M625B"},
+   {"mm": [210.9, 291.5, 294.5, 298.9], "text": "EXTERNAL_POWER_SUPPLY_ERAME"},
+   {"mm": [0.0, 279.6, 4.5, 283.4], "text": "98"},
+   {"mm": [14.0, 279.6, 25.9, 284.6], "text": "M495"},
+   {"mm": [35.6, 279.8, 56.3, 284.6], "text": "M451M453A"},
+   {"mm": [10.8, 274.8, 55.7, 280.1], "text": "MONITOR TB CUE"},
+   {"mm": [10.1, 270.5, 29.8, 275.3], "text": "MODULES"},
+   {"mm": [36.5, 271.0, 55.7, 275.8], "text": "MOD AMP"},
+   {"mm": [0.2, 246.8, 12.7, 249.4], "text": "S1 MON"},
+   {"mm": [16.6, 246.8, 44.3, 249.9], "text": "HDPH STUDIO T/B"},
+   {"mm": [49.2, 247.2, 54.4, 250.3], "text": "CUE"},
+   {"mm": [101.3, 188.5, 119.6, 193.3], "text": "11.00 in."},
+   {"mm": [236.4, 115.7, 255.4, 120.5], "text": "24.75 in."},
+   {"mm": [11.2, 96.1, 16.0, 98.5], "text": "PS2"},
+   {"mm": [8.0, 77.9, 12.7, 80.6], "text": "E4G"},
+   {"mm": [94.3, 70.6, 101.9, 75.4], "text": "EXT"},
+   {"mm": [94.3, 51.8, 102.6, 56.6], "text": "AUX"},
+   {"mm": [92.6, 33.7, 103.6, 38.7], "text": "Ipcm 21"},
+   {"mm": [92.6, 29.4, 103.6, 34.2], "text": "ImonO"},
+   {"mm": [93.1, 15.8, 100.8, 20.6], "text": "PGM"},
+   {"mm": [93.1, 11.4, 104.1, 16.5], "text": "JMONO"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout 900438-04-001, size B (assumed) 305 × 432 mm, 1414 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 2–305 mm across, 0–432 mm up",
+  "- **Outlines:** line 266 rings, 3,734 straight (13,008 mm) / 335 curved (458 mm); text 208 rings, 1,437 straight (1,695 mm) / 509 curved (703 mm)",
+  "- **Closed boxes:** 13; named: 1m4974M479 MSTRI AUX DULES |MOD MoD; PSI M625B; M495 MONITOR MODULES; M451M453A TB MOD; CUE AMP",
+  "- **Words (OCR):** 42 in 31 lines: 19.00 in_ · MONO AUX · 1497 · 1m4974M479 · ASTER MSTRI AUX · FUTURE · DULES |MOD MoD · PSI · PS2 · M625B · M625B · EXTERNAL_POWER_SUPPLY_ERAME"
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "drawing": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438 - 900438-04-001 - TERMINAL BLOC ERMINAL BLOCKS FROM RIGHT SIDE CONSOLE.jpg",
+ "version": 1,
+ "trace": "_traces/729bb96b581874b9.svg",
+ "sheet": {
+  "number": "900438-04-001",
+  "title": "Terminal Bloc Erminal Blocks From Right Side Console",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 180,
+  "px": [1414, 2000],
+  "mm": [305.3, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [-0.1, 51.8, 302.8, 431.8],
+ "outlines": {
+  "line": {"rings": 252, "straight": {"n": 2755, "mm": 7695.7}, "curved": {"n": 386, "mm": 512.4}},
+  "text": {"rings": 80, "straight": {"n": 528, "mm": 608.9}, "curved": {"n": 183, "mm": 246.6}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [61.5, 130.2, 75.8, 222.4], "w": 14.2, "h": 92.2, "from": "ring"},
+  {"mm": [63.7, 130.6, 73.8, 221.9], "w": 10.1, "h": 91.3, "from": "ring"},
+  {"mm": [9.1, 208.1, 19.2, 215.9], "w": 10.1, "h": 7.8, "from": "ring"},
+  {"mm": [19.6, 208.1, 29.4, 215.9], "w": 9.7, "h": 7.8, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout 900438-04-001, size B (assumed) 305 × 432 mm, 1414 × 2000 px traced (0.216 mm/px), turned 180°",
+  "- **Ink extent:** 0–303 mm across, 52–432 mm up",
+  "- **Outlines:** line 252 rings, 2,755 straight (7,696 mm) / 386 curved (512 mm); text 80 rings, 528 straight (609 mm) / 183 curved (247 mm)",
+  "- **Closed boxes:** 4"
+ ]
+}

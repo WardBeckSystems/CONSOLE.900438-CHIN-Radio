@@ -1,0 +1,54 @@
+{
+ "drawing": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438 - 900438-04-002 - PER CUSTOMER APPROVAL.jpg",
+ "version": 1,
+ "trace": "_traces/75e3c8ccd2d611e5.svg",
+ "sheet": {
+  "number": "900438-04-002",
+  "title": "Per Customer Approval",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 270,
+  "px": [2000, 1414],
+  "mm": [431.8, 305.3],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 19.6, 412.2, 305.3],
+ "outlines": {
+  "line": {"rings": 380, "straight": {"n": 5307, "mm": 15627.7}, "curved": {"n": 728, "mm": 1065.7}},
+  "text": {"rings": 138, "straight": {"n": 946, "mm": 1140.2}, "curved": {"n": 285, "mm": 397.8}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [288.2, 95.6, 300.5, 101.9], "w": 12.3, "h": 6.3, "from": "ring"},
+  {"mm": [300.7, 95.6, 312.8, 101.9], "w": 12.1, "h": 6.3, "from": "ring"},
+  {"mm": [321.9, 95.4, 400.3, 101.7], "w": 78.4, "h": 6.3, "from": "ring"},
+  {"mm": [288.2, 89.4, 300.6, 95.2], "w": 12.4, "h": 5.8, "from": "ring"},
+  {"mm": [300.7, 89.4, 312.8, 95.2], "w": 12.1, "h": 5.8, "from": "ring"},
+  {"mm": [313.0, 89.0, 400.3, 95.2], "w": 87.3, "h": 6.2, "from": "ring"},
+  {"mm": [256.7, 70.8, 321.9, 88.7], "w": 65.2, "h": 17.9, "from": "ring"},
+  {"mm": [321.9, 70.4, 410.6, 88.6], "w": 88.7, "h": 18.1, "from": "ring"},
+  {"mm": [256.9, 64.3, 292.5, 70.5], "w": 35.6, "h": 6.2, "from": "ring"},
+  {"mm": [293.0, 44.4, 410.6, 70.2], "w": 117.7, "h": 25.8, "from": "ring"},
+  {"mm": [256.9, 57.7, 292.5, 64.1], "w": 35.6, "h": 6.4, "from": "ring"},
+  {"mm": [256.7, 51.4, 292.5, 57.6], "w": 35.8, "h": 6.3, "from": "ring"},
+  {"mm": [256.9, 44.9, 292.5, 51.0], "w": 35.6, "h": 6.0, "from": "ring"},
+  {"mm": [256.7, 32.0, 275.1, 44.3], "w": 18.4, "h": 12.3, "from": "ring"},
+  {"mm": [275.3, 38.2, 311.5, 44.0], "w": 36.3, "h": 5.8, "from": "ring"},
+  {"mm": [311.7, 31.7, 322.6, 44.0], "w": 10.8, "h": 12.3, "from": "ring"},
+  {"mm": [322.8, 31.4, 394.4, 44.0], "w": 71.7, "h": 12.7, "from": "ring"},
+  {"mm": [394.7, 31.4, 410.7, 43.8], "w": 16.0, "h": 12.5, "from": "ring"},
+  {"mm": [275.2, 32.0, 311.3, 38.0], "w": 36.1, "h": 6.0, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [{"c": [330.0, 38.0], "r": 1.2, "lines": 0}],
+ "summary": [
+  "- **Sheet:** layout 900438-04-002, size B (assumed) 432 × 305 mm, 2000 × 1414 px traced (0.216 mm/px), turned 270°",
+  "- **Ink extent:** 0–412 mm across, 20–305 mm up",
+  "- **Outlines:** line 380 rings, 5,307 straight (15,628 mm) / 728 curved (1,066 mm); text 138 rings, 946 straight (1,140 mm) / 285 curved (398 mm)",
+  "- **Closed boxes:** 19",
+  "- **Dots (junctions):** 1"
+ ]
+}

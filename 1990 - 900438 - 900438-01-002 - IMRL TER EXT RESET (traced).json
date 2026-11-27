@@ -1,0 +1,83 @@
+{
+ "drawing": "Consoles/1990-1999/900438 - CHIN Radio/1990 - 900438 - 900438-01-002 - IMRL TER EXT RESET.jpg",
+ "version": 1,
+ "trace": "_traces/e94a555b330ca4a7.svg",
+ "sheet": {
+  "number": "900438-01-002",
+  "title": "Imrl Ter Ext Reset",
+  "dtype": "01",
+  "type": "functional",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1414, 2000],
+  "mm": [305.3, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [2.5, 0.0, 304.9, 431.8],
+ "outlines": {
+  "line": {"rings": 75, "straight": {"n": 800, "mm": 1794.5}, "curved": {"n": 107, "mm": 139.5}},
+  "text": {"rings": 40, "straight": {"n": 337, "mm": 405.9}, "curved": {"n": 93, "mm": 138.2}}
+ },
+ "centre_lines": {
+  "layers": {
+   "line": {"paths": 345, "straight": {"n": 380, "mm": 719.2}, "curved": {"n": 0, "mm": 0.0}},
+   "text": {"paths": 483, "straight": {"n": 576, "mm": 375.8}, "curved": {"n": 0, "mm": 0.0}}
+  },
+  "closed_paths": 5,
+  "orientation": {"horizontal": {"n": 259, "mm": 469.9}, "vertical": {"n": 259, "mm": 312.2}, "diagonal": {"n": 438, "mm": 312.9}},
+  "note": "straight runs by direction (within 5°); curved = runs that fit a circle"
+ },
+ "circles": [],
+ "boxes": [{"mm": [64.8, 364.4, 109.0, 396.0], "w": 44.3, "h": 31.5, "from": "block", "words": ["TMRL_TMER", "WBS"]}],
+ "text": {
+  "words": 9,
+  "lines": [
+   {"mm": [79.2, 397.7, 94.3, 404.2], "text": "IMER"},
+   {"mm": [70.0, 378.0, 79.2, 382.4], "text": "WBS"},
+   {"mm": [80.7, 377.6, 104.9, 382.9], "text": "TMRL_TMER"},
+   {"mm": [28.9, 335.9, 36.1, 340.3], "text": "EXT"},
+   {"mm": [37.6, 335.9, 51.0, 340.7], "text": "RESET"},
+   {"mm": [64.6, 328.0, 75.3, 333.2], "text": "AUTO"},
+   {"mm": [111.4, 325.1, 123.3, 329.5], "text": "START"},
+   {"mm": [111.4, 321.5, 121.8, 325.8], "text": "STOP"},
+   {"mm": [111.4, 317.2, 123.7, 321.5], "text": "RESET"}
+  ]
+ },
+ "dots": [],
+ "nets": {
+  "groups": 17,
+  "wire_runs": 46,
+  "dotted_junctions": 0,
+  "note": "first pass: horizontal / vertical centre-line runs of 0.8 mm or more, joined end to end; groups under 5 mm left out; components (diagonal or curved ink) separate groups; labels are OCR words within 5 mm of a free end; long straight lines along the frame left out",
+  "list": [
+   {"mm": 92.6, "runs": 1, "ends": 2, "bbox": [46.9, 0.6, 46.9, 93.3], "labels": []},
+   {"mm": 72.8, "runs": 2, "ends": 2, "bbox": [73.6, 145.1, 146.8, 145.3], "labels": []},
+   {"mm": 50.7, "runs": 1, "ends": 2, "bbox": [20.9, 144.9, 71.7, 145.1], "labels": []},
+   {"mm": 38.2, "runs": 1, "ends": 2, "bbox": [266.4, 146.2, 304.6, 146.4], "labels": []},
+   {"mm": 34.3, "runs": 4, "ends": 2, "bbox": [229.9, 145.7, 265.6, 146.2], "labels": []},
+   {"mm": 28.3, "runs": 1, "ends": 2, "bbox": [82.0, 320.2, 110.3, 320.2], "labels": ["START", "STOP", "RESET"]},
+   {"mm": 27.4, "runs": 2, "ends": 2, "bbox": [91.8, 324.1, 110.3, 333.1], "labels": ["START", "STOP", "RESET"]},
+   {"mm": 24.6, "runs": 1, "ends": 2, "bbox": [189.8, 145.7, 214.4, 145.7], "labels": []},
+   {"mm": 16.6, "runs": 1, "ends": 2, "bbox": [172.3, 145.5, 188.9, 145.5], "labels": []},
+   {"mm": 12.3, "runs": 2, "ends": 2, "bbox": [81.4, 320.6, 81.4, 333.3], "labels": ["AUTO"]},
+   {"mm": 9.5, "runs": 2, "ends": 2, "bbox": [158.3, 145.3, 167.8, 145.7], "labels": []},
+   {"mm": 8.0, "runs": 3, "ends": 3, "bbox": [69.7, 348.9, 73.2, 354.1], "labels": []},
+   {"mm": 7.6, "runs": 1, "ends": 2, "bbox": [102.6, 328.0, 110.1, 328.0], "labels": ["START", "STOP"]},
+   {"mm": 7.4, "runs": 1, "ends": 2, "bbox": [3.5, 145.1, 10.8, 145.5], "labels": []},
+   {"mm": 5.8, "runs": 1, "ends": 2, "bbox": [13.0, 144.9, 18.8, 145.3], "labels": []},
+   {"mm": 5.8, "runs": 1, "ends": 2, "bbox": [215.3, 145.7, 221.1, 145.7], "labels": []},
+   {"mm": 5.2, "runs": 1, "ends": 2, "bbox": [91.8, 348.9, 91.8, 354.1], "labels": []}
+  ]
+ },
+ "summary": [
+  "- **Sheet:** functional 900438-01-002, size B (assumed) 305 × 432 mm, 1414 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 2–305 mm across, 0–432 mm up",
+  "- **Outlines:** line 75 rings, 800 straight (1,794 mm) / 107 curved (140 mm); text 40 rings, 337 straight (406 mm) / 93 curved (138 mm)",
+  "- **Centre lines:** 828 paths (5 closed); straight 1,095 mm, curved 0.0 mm; horizontal 470 mm, vertical 312 mm, diagonal 313 mm",
+  "- **Closed boxes:** 1; named: TMRL_TMER WBS",
+  "- **Words (OCR):** 9 in 9 lines: IMER · WBS · TMRL_TMER · EXT · RESET · AUTO · START · STOP · RESET",
+  "- **Wiring (first pass):** 17 connected wire groups from 46 runs; labelled ends: 28 mm → START, STOP, RESET; 27 mm → START, STOP, RESET; 12 mm → AUTO; 8 mm → START, STOP"
+ ]
+}
